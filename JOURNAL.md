@@ -18,7 +18,7 @@
 2. [2026-10-25: After a bit of thinking, i might use the midi-project as a base and continue on with my ideas.](#2026-10-25-after-a-bit-of-thinking-i-might-use-the-midi-proj)
 3. [2026-10-25: ![Screenshot 2026-10-25 21.14.42](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/1eb576b919d184f437fffd48d5daf0dd4188baa4ff08479982dd95488267e256.png)](#2026-10-25-screenshot-2026-10-25-211442httpshalflifehackclub)
 4. [2026-10-25: Bruh...](#2026-10-25-bruh)
-5. [2026-12-07: Work session](#2026-12-07-work-session)
+5. [2026-12-07: Work session:](#2026-12-07-work-session)
 
 ## Design
 
@@ -101,8 +101,11 @@ And final pcb :
 
 ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/6ef2cc44d429ce522113f87fac117dadc2b2cc106af60d28d1bf5bc3aaf8229f.png)
 
-### 2026-12-07: Work session
+### 2026-12-07: Work session:
 
 **0.43h**
+
+Work session:
+In this session i started making the design for the key in order to use in the 3d model of the pcb
 
 [Timelapse](https://lookout.hackclub.com/api/media/fa30faec-6de8-4593-8949-784300e8952b/video.mp4)
