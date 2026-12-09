@@ -4,7 +4,7 @@
 I was very curious to make a keyboard where you could record notes and play them back cycling through different instruments which was my inspiration for this project.
 
 It works like the midi-keyboard (the starter for half-life) but you can record notes.
-<img width="557" height="506" alt="image" src="https://github.com/user-attachments/assets/b28e03c4-41ee-4729-a952-33380c74a529" />
+<img width="527" height="384" alt="image" src="https://github.com/user-attachments/assets/2fd0723c-6716-49d3-a69e-b3c0f85ea223" />
 ## parts
 - I used pads to be able to produce the sounds
 - used a rotary encoder to choose different instruments
