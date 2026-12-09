@@ -22,6 +22,7 @@ It works like the midi-keyboard (the starter for half-life) but you can record n
 - this board also contains SK6812 MINI-E Neopixels as backlighting:
 <img width="290" height="119" alt="image" src="https://github.com/user-attachments/assets/86166dd6-19bc-4109-9914-b6eedad72a12" />
 
+##
 
 Schematic bellow :
 <img width="485" height="431" alt="image" src="https://github.com/user-attachments/assets/ea6fac76-b2de-4a3b-b872-189397a9caf4" />
