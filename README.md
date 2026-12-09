@@ -6,14 +6,18 @@ I was very curious to make a keyboard where you could record notes and play them
 It works like the midi-keyboard (the starter for half-life) but you can record notes.
 <img width="527" height="384" alt="image" src="https://github.com/user-attachments/assets/2fd0723c-6716-49d3-a69e-b3c0f85ea223" />
 ## parts
-- I used pads to be able to produce the sounds
+- The pads you see are conductive and when tapped produce a signal travelling to the microcontroller to play a sound 
 - used a rotary encoder to choose different instruments
 - switches to record , play and pause
 - a esp-32 S3 Zero as the microcontroller
 
 ## how it works
-- the code simply stores the notes in a matrix allowing you replay the entire matrix to a device that can play the notes.
-- you will need the software to recognise the board as a midi device.
+- the board contains 3 buttons , record to record, play to play recorded notes and pause to pause the recording / note
+- the board contains a rotary encoder to switch between dif instruments
+- the code simply stores the notes in a matrix when recording allowing you to replay the entire matrix.
+- you will need to plug your device into your computer and use software (any software allowing you to connect and play midi notes) which will use your
+  device in order to play the notes you produce
+  
 
 Schematic bellow :
 <img width="485" height="431" alt="image" src="https://github.com/user-attachments/assets/ea6fac76-b2de-4a3b-b872-189397a9caf4" />
