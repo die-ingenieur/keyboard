@@ -22,6 +22,10 @@ It works like the midi-keyboard (the starter for half-life) but you can record n
 - this board also contains SK6812 MINI-E Neopixels as backlighting:
 <img width="290" height="119" alt="image" src="https://github.com/user-attachments/assets/86166dd6-19bc-4109-9914-b6eedad72a12" />
 
+link to keycap design:
+
+[
+https://cad.onshape.com/documents/160b7075ec2529beb78d58e8/w/3dc58f998ddc61faabf505a4/e/526e4715712241669ee08e99?renderMode=0&uiState=6b289880c8fefc3040fe954c](https://cad.onshape.com/documents/160b7075ec2529beb78d58e8/w/3dc58f998ddc61faabf505a4/e/526e4715712241669ee08e99?renderMode=0&uiState=6b289880c8fefc3040fe954c)
 
 
 Schematic below :
